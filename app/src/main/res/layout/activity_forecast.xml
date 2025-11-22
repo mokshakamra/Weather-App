@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@drawable/forecast_gradient_bg"
+    tools:context=".ForecastActivity">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/forecast_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5-Day Forecast for [City]"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Fancy Card Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/info_card_bg"
+        android:elevation="8dp"
+        android:layout_marginTop="10dp">
+
+        <!-- Item 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Day 1 (Tomorrow): 22°C | Mostly Cloudy"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#A5D6A7"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Item 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Day 2: 20°C | Light Rain"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="10dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#A5D6A7"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Item 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Day 3: 24°C | Sunny"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="10dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#A5D6A7"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Item 4 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Day 4: 25°C | Clear Skies"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="10dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#A5D6A7"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Item 5 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Day 5: 18°C | Heavy Wind"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="4dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
